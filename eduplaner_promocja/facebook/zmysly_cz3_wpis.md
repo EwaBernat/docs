@@ -1,4 +1,4 @@
-# Zmysły cz. 3 – TRZY ZMYSŁY, O KTÓRYCH MÓWI SIĘ NAJMNIEJ – wpis na Facebook
+# Zmysły cz. 3 – DLACZEGO O TYCH TRZECH ZMYSŁACH MÓWI SIĘ NAJMNIEJ? – wpis na Facebook
 Proponowana publikacja: środa 2.12.2026 (cz. 2 o dotyku – sobota 28.11)
 Status: WERSJA ROBOCZA – przed publikacją sprawdzić w 12_BAZA_PRAWNA (zdanie o WOPFU/IPET)
 oraz potwierdzić, że profil sensoryczny w EduPlaner2026 obejmuje zmysł przedsionkowy i interocepcję.
@@ -8,7 +8,7 @@ Czucie głębokie było już w cz. 2 – tutaj tylko krótko, z odesłaniem.
 
 ## TREŚĆ WPISU (do wklejenia)
 
-🧠 ZMYSŁY cz. 3 – trzy zmysły, o których mówi się najmniej
+🧠 ZMYSŁY cz. 3 – Dlaczego o tych trzech zmysłach mówi się najmniej?
 
 W szkole uczymy się o pięciu zmysłach: wzroku, słuchu, dotyku, smaku i węchu. A przecież dziecko w każdej sekundzie korzysta jeszcze z trzech innych:
 🔄 zmysłu przedsionkowego (równowagi),
